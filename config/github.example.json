@@ -1,0 +1,5 @@
+{
+  "trending-url": "http://localhost:8180",
+  "readme-url": "https://api.github.com/repos/{author}/{repo}/readme",
+  "token": "ghp_***"
+}
